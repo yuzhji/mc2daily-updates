@@ -2,7 +2,7 @@
   "versionCode": 183,
   "versionName": "15.45",
   "apk": "mc2daily-latest.apk",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yuzhji/mc2daily-updates@main/mc2daily-latest.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yuzhji/mc2daily-updates@master/mc2daily-latest.apk",
   "size": 381911,
   "sha256": "78a80d6c1077336221c22358e91d1d886b351b717d7f4b3035955f349081c647",
   "notes": "修复家园银行定期先取后存；前后台互斥、切后台保活。",
