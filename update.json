@@ -1,11 +1,11 @@
 {
-  "versionCode": 185,
-  "versionName": "15.47",
-  "apk": "mc2daily-15.47.apk",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yuzhji/mc2daily-updates@master/mc2daily-15.47.apk",
-  "apkApiUrl": "https://api.github.com/repos/yuzhji/mc2daily-updates/contents/mc2daily-15.47.apk?ref=master",
-  "size": 398295,
-  "sha256": "4db672d5c7b9502bbac1372979c40346089afccc9975323ca1efec4642ff528f",
-  "notes": "新增App内检查更新/下载/安装；家园银行定期先取后存修复；前后台互斥与切后台保活。",
+  "versionCode": 187,
+  "versionName": "15.49",
+  "apk": "mc2daily-15.49.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yuzhji/mc2daily-updates@master/mc2daily-15.49.apk",
+  "apkApiUrl": "https://api.github.com/repos/yuzhji/mc2daily-updates/contents/mc2daily-15.49.apk?ref=master",
+  "size": 402391,
+  "sha256": "f7cce2f500c0977afaddb74c37e53159a2a50bd7847cbb4d330b574d05fc31ac",
+  "notes": "书签默认选最新文件；执行/定时前强制重读本地书签，文件更新后立即用新账号；定时自动备份，重装后恢复。",
   "minVersionCode": 1
 }
