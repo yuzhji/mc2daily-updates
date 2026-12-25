@@ -1,11 +1,11 @@
 {
-  "versionCode": 188,
-  "versionName": "15.50",
-  "apk": "mc2daily-15.50.apk",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yuzhji/mc2daily-updates@master/mc2daily-15.50.apk",
-  "apkApiUrl": "https://api.github.com/repos/yuzhji/mc2daily-updates/contents/mc2daily-15.50.apk?ref=master",
+  "versionCode": 189,
+  "versionName": "15.51",
+  "apk": "mc2daily-15.51.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yuzhji/mc2daily-updates@master/mc2daily-15.51.apk",
+  "apkApiUrl": "https://api.github.com/repos/yuzhji/mc2daily-updates/contents/mc2daily-15.51.apk?ref=master",
   "size": 402391,
-  "sha256": "48d7ccea1038046b7a76e2109df3a216acb27229ab8456386ae1b35427684a1a",
-  "notes": "新增一键施肥任务（普通化肥1小时）；执行前重读最新书签；定时自动备份重装恢复。",
+  "sha256": "11c55090c2f87208e78f16ef045d674bd2ff565e241973f3ef4b9043c2450d73",
+  "notes": "一键施肥兼顾牧场一键操作与畜牧场一键操作；保留书签执行前刷新、定时备份恢复与检查更新。",
   "minVersionCode": 1
 }
