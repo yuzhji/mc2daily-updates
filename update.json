@@ -1,11 +1,11 @@
 {
-  "versionCode": 187,
-  "versionName": "15.49",
-  "apk": "mc2daily-15.49.apk",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/yuzhji/mc2daily-updates@master/mc2daily-15.49.apk",
-  "apkApiUrl": "https://api.github.com/repos/yuzhji/mc2daily-updates/contents/mc2daily-15.49.apk?ref=master",
+  "versionCode": 188,
+  "versionName": "15.50",
+  "apk": "mc2daily-15.50.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yuzhji/mc2daily-updates@master/mc2daily-15.50.apk",
+  "apkApiUrl": "https://api.github.com/repos/yuzhji/mc2daily-updates/contents/mc2daily-15.50.apk?ref=master",
   "size": 402391,
-  "sha256": "f7cce2f500c0977afaddb74c37e53159a2a50bd7847cbb4d330b574d05fc31ac",
-  "notes": "书签默认选最新文件；执行/定时前强制重读本地书签，文件更新后立即用新账号；定时自动备份，重装后恢复。",
+  "sha256": "48d7ccea1038046b7a76e2109df3a216acb27229ab8456386ae1b35427684a1a",
+  "notes": "新增一键施肥任务（普通化肥1小时）；执行前重读最新书签；定时自动备份重装恢复。",
   "minVersionCode": 1
 }
